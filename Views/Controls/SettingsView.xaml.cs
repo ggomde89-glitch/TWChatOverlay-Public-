@@ -180,7 +180,7 @@ namespace TWChatOverlay.Views
             {
                 System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
                 {
-                    FileName = "https://github.com/TWHome-Git/TWChatOverlay/releases",
+                    FileName = "https://github.com/ggomde89-glitch/TWChatOverlay-Public-/releases",
                     UseShellExecute = true,
                 });
             }

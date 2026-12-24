@@ -18,7 +18,6 @@ mono_crash.*
 
 .dotnet/
 .vscode/
-.github/
 
 # Build results
 [Dd]ebug/
