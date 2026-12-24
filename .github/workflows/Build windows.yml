@@ -81,7 +81,8 @@ jobs:
       contents: write
     steps:
       - name: Download build artifact
-        uses: download-artifact@v8
+        uses:
+        download-artifact@v8
         with:
           name: TWChatOverlay-win-x64
           path: dist
